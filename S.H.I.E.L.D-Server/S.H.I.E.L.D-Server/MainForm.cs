@@ -47,7 +47,7 @@ namespace S.H.I.E.L.D_Server
         private void TableInitialization()
         {
             GridView.Columns.Add("ID", "ID");
-            GridView.Columns.Add("DestinationIP", "Destination IP");
+            GridView.Columns.Add("SourceIP", "Source IP");
             GridView.Columns.Add("DestinationPort", "Destination Port");
             GridView.Columns.Add("AvgForwardSegmentSize", "Average Forward Segment Size");
             GridView.Columns.Add("MaxPacketLength", "Max Packet Length");

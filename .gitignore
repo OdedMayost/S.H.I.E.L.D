@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+# The dataset is generated with tools/prepare_dataset.py
+S.H.I.E.L.D-Server/S.H.I.E.L.D-Server/ModelFiles/CICIDS2017.csv
+*.csv
